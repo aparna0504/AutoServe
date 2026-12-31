@@ -1,0 +1,167 @@
+.booking-form-card {
+    background: #fff;
+    border-radius: 14px;
+    padding: 32px;
+    max-width: 1050px;
+    box-shadow: 0 5px 20px rgba(0, 0, 0, 0.08);
+  }
+  
+  
+  .booking-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 22px 30px;
+  }
+  
+  
+  .form-group {
+    display: flex;
+    flex-direction: column;
+  }
+  
+  
+  .form-group label {
+    font-weight: 600;
+    margin-bottom: 8px;
+    color: #3d3d4d;
+  }
+  
+  
+  .form-group label span {
+    color: #e94560;
+    margin-left: 4px;
+  }
+  
+  
+  .form-group input,
+  .form-group select,
+  .form-group textarea {
+    width: 100%;
+    box-sizing: border-box;
+    padding: 13px 15px;
+    border: 1px solid #d7d9e0;
+    border-radius: 8px;
+    font-size: 15px;
+    background: #fff;
+    transition: 0.2s;
+  }
+  
+  
+  .form-group input:focus,
+  .form-group select:focus,
+  .form-group textarea:focus {
+    outline: none;
+    border-color: #e94560;
+    box-shadow: 0 0 0 3px rgba(233, 69, 96, 0.1);
+  }
+  
+  
+  .technician-field,
+  .notes-field {
+    grid-column: 1 / -1;
+  }
+  
+  
+  .technician-field select {
+    max-width: 100%;
+  }
+  
+  
+  .form-group small {
+    margin-top: 7px;
+    color: #888;
+    font-size: 13px;
+  }
+  
+  
+  .booking-actions {
+    grid-column: 1 / -1;
+  
+    display: flex;
+    justify-content: flex-end;
+  
+    border-top: 1px solid #eee;
+    padding-top: 20px;
+    margin-top: 5px;
+  }
+  
+  
+  .booking-submit {
+    min-width: 180px;
+    padding: 13px 25px;
+    border: none;
+    border-radius: 8px;
+    background: #e94560;
+    color: white;
+    font-size: 15px;
+    font-weight: 700;
+    cursor: pointer;
+  }
+  
+  
+  .booking-submit:hover {
+    background: #d93652;
+  }
+  
+  
+  .booking-submit:disabled {
+    opacity: 0.6;
+    cursor: not-allowed;
+  }
+  
+  
+  .technician-info {
+    max-width: 1050px;
+    margin-top: 24px;
+  
+    display: flex;
+    align-items: flex-start;
+    gap: 15px;
+  
+    padding: 20px;
+  
+    border: 1px solid #cbdcf8;
+    border-radius: 10px;
+  
+    background: #f5f9ff;
+  }
+  
+  
+  .info-icon {
+    font-size: 20px;
+  }
+  
+  
+  .technician-info h3 {
+    margin: 0 0 7px;
+    color: #172554;
+  }
+  
+  
+  .technician-info p {
+    margin: 0;
+    color: #334155;
+  }
+  
+  
+  @media (max-width: 768px) {
+  
+    .booking-grid {
+      grid-template-columns: 1fr;
+    }
+  
+    .technician-field,
+    .notes-field,
+    .booking-actions {
+      grid-column: auto;
+    }
+  
+    .booking-form-card {
+      padding: 20px;
+    }
+  
+    .booking-submit {
+      width: 100%;
+    }
+  
+  }

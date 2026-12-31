@@ -1,0 +1,329 @@
+/* =========================================================
+   TECHNICIANS PAGE
+   Matches Manage Bookings design
+   ========================================================= */
+
+   .technician-count {
+    font-size: 15px;
+    color: #777;
+    font-weight: 500;
+    margin-top: 5px;
+  }
+  
+  
+  /* =========================================================
+     FORM CARD
+     ========================================================= */
+  
+  .technician-form-card {
+    background: #ffffff;
+    border-radius: 14px;
+    padding: 28px;
+    margin-bottom: 24px;
+    box-shadow: 0 4px 14px rgba(0, 0, 0, 0.07);
+  }
+  
+  .technician-form-header {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    margin-bottom: 25px;
+  }
+  
+  .technician-form-icon {
+    width: 48px;
+    height: 48px;
+    border-radius: 12px;
+    background: #fff0f3;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 25px;
+  }
+  
+  .technician-form-header h2 {
+    margin: 0;
+    font-size: 22px;
+    color: #242438;
+  }
+  
+  .technician-form-header p {
+    margin: 5px 0 0;
+    color: #888;
+    font-size: 14px;
+  }
+  
+  
+  /* =========================================================
+     FORM GRID
+     ========================================================= */
+  
+  .technician-form-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 20px;
+  }
+  
+  .technician-specialization {
+    grid-column: 1 / -1;
+    max-width: 50%;
+  }
+  
+  
+  /* =========================================================
+     FORM GROUP
+     ========================================================= */
+  
+  .technician-form-card .form-group {
+    display: flex;
+    flex-direction: column;
+  }
+  
+  .technician-form-card .form-group label {
+    font-size: 14px;
+    font-weight: 600;
+    color: #3f3f46;
+    margin-bottom: 7px;
+  }
+  
+  .technician-form-card .form-group label span {
+    color: #e94560;
+  }
+  
+  .technician-form-card input,
+  .technician-form-card select {
+    width: 100%;
+    height: 44px;
+    padding: 0 13px;
+    border: 1px solid #d9d9df;
+    border-radius: 8px;
+    background: #ffffff;
+    color: #333;
+    font-size: 14px;
+    outline: none;
+    box-sizing: border-box;
+    transition: 0.2s ease;
+  }
+  
+  .technician-form-card input:focus,
+  .technician-form-card select:focus {
+    border-color: #e94560;
+    box-shadow: 0 0 0 3px rgba(233, 69, 96, 0.10);
+  }
+  
+  .technician-form-card input::placeholder {
+    color: #aaa;
+  }
+  
+  .technician-form-card small {
+    color: #888;
+    font-size: 12px;
+    margin-top: 5px;
+  }
+  
+  
+  /* =========================================================
+     FORM ACTIONS
+     ========================================================= */
+  
+  .technician-form-actions {
+    display: flex;
+    justify-content: flex-end;
+    gap: 10px;
+    margin-top: 25px;
+    padding-top: 20px;
+    border-top: 1px solid #eeeeee;
+  }
+  
+  .technician-form-actions button {
+    height: 42px;
+    padding: 0 20px;
+    border-radius: 8px;
+    border: none;
+    font-size: 14px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: 0.2s ease;
+  }
+  
+  .technician-form-actions button:disabled {
+    opacity: 0.6;
+    cursor: not-allowed;
+  }
+  
+  .technician-form-actions .btn-primary {
+    background: #e94560;
+    color: white;
+  }
+  
+  .technician-form-actions .btn-primary:hover:not(:disabled) {
+    background: #d93652;
+  }
+  
+  .technician-form-actions .btn-secondary {
+    background: #f1f1f4;
+    color: #444;
+  }
+  
+  .technician-form-actions .btn-secondary:hover:not(:disabled) {
+    background: #e5e5e9;
+  }
+  
+  
+  /* =========================================================
+     TABLE CARD
+     ========================================================= */
+  
+  .technician-table-card {
+    background: #ffffff;
+    border-radius: 14px;
+    overflow: hidden;
+    box-shadow: 0 4px 14px rgba(0, 0, 0, 0.07);
+  }
+  
+  .technician-table-header {
+    padding: 22px 25px 15px;
+  }
+  
+  .technician-table-header h2 {
+    margin: 0;
+    color: #242438;
+    font-size: 22px;
+  }
+  
+  .technician-table-header p {
+    margin: 5px 0 0;
+    color: #888;
+    font-size: 14px;
+  }
+  
+  
+  /* =========================================================
+     TECHNICIAN TABLE
+     ========================================================= */
+  
+  .technician-table {
+    width: 100%;
+  }
+  
+  .technician-table th {
+    white-space: nowrap;
+  }
+  
+  .technician-table td {
+    vertical-align: middle;
+  }
+  
+  
+  /* =========================================================
+     TECHNICIAN NAME
+     ========================================================= */
+  
+  .technician-name-cell {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+  }
+  
+  .technician-avatar {
+    width: 36px;
+    height: 36px;
+    border-radius: 50%;
+    background: #fff0f3;
+    color: #e94560;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-weight: 700;
+    font-size: 14px;
+  }
+  
+  
+  /* =========================================================
+     SPECIALIZATION BADGE
+     ========================================================= */
+  
+  .specialization-badge {
+    display: inline-flex;
+    align-items: center;
+    padding: 6px 10px;
+    border-radius: 20px;
+    background: #fef3f5;
+    color: #d93652;
+    font-size: 12px;
+    font-weight: 600;
+  }
+  
+  
+  /* =========================================================
+     DELETE BUTTON
+     ========================================================= */
+  
+  .delete-technician-btn {
+    border: 1px solid #f0c4cc;
+    background: #fff5f6;
+    color: #d93652;
+    padding: 7px 12px;
+    border-radius: 7px;
+    font-size: 13px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: 0.2s ease;
+  }
+  
+  .delete-technician-btn:hover {
+    background: #e94560;
+    color: white;
+    border-color: #e94560;
+  }
+  
+  
+  /* =========================================================
+     EMPTY STATE
+     ========================================================= */
+  
+  .technician-empty {
+    text-align: center;
+    padding: 55px 20px;
+  }
+  
+  .empty-icon {
+    font-size: 42px;
+    margin-bottom: 10px;
+  }
+  
+  .technician-empty h3 {
+    margin: 0;
+    color: #333;
+  }
+  
+  .technician-empty p {
+    margin-top: 6px;
+    color: #888;
+  }
+  
+  
+  /* =========================================================
+     RESPONSIVE
+     ========================================================= */
+  
+  @media (max-width: 800px) {
+  
+    .technician-form-grid {
+      grid-template-columns: 1fr;
+    }
+  
+    .technician-specialization {
+      grid-column: auto;
+      max-width: 100%;
+    }
+  
+    .technician-form-actions {
+      justify-content: stretch;
+    }
+  
+    .technician-form-actions button {
+      flex: 1;
+    }
+  
+  }
